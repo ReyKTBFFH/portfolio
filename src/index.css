@@ -9,6 +9,11 @@
   body {
     @apply bg-base text-ink font-sans antialiased;
   }
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
   ::selection {
     @apply bg-accent/30 text-ink;
   }
@@ -19,7 +24,7 @@
     @apply mx-auto w-full max-w-content px-6 md:px-8;
   }
   .eyebrow {
-    @apply font-mono text-xs uppercase tracking-[0.2em] text-accent;
+    @apply font-mono text-xs uppercase tracking-[0.2em] text-accent-ink;
   }
   .card {
     @apply rounded-xl border border-border bg-surface/80 backdrop-blur-sm;

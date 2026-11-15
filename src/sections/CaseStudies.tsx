@@ -53,7 +53,7 @@ export default function CaseStudies() {
                   <dd className="mt-1 text-muted">{cs.solution}</dd>
                 </div>
                 <div>
-                  <dt className="font-mono text-xs uppercase tracking-wider text-accent">Impact</dt>
+                  <dt className="font-mono text-xs uppercase tracking-wider text-accent-ink">Impact</dt>
                   <dd className="mt-1 text-ink">{cs.impact}</dd>
                 </div>
               </dl>

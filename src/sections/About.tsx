@@ -25,7 +25,7 @@ export default function About() {
           <div className="grid grid-cols-2 gap-4 self-start">
             {about.highlights.map((h) => (
               <div key={h.label} className="card p-5">
-                <div className="font-mono text-2xl font-semibold text-accent">{h.value}</div>
+                <div className="font-mono text-2xl font-semibold text-accent-ink">{h.value}</div>
                 <div className="mt-1 text-sm text-muted">{h.label}</div>
               </div>
             ))}
@@ -61,7 +61,7 @@ export default function About() {
             const Icon = principleIcons[p.icon];
             return (
               <div key={p.title} className="card h-full p-6 transition-colors hover:border-accent/30">
-                <span className="inline-flex rounded-lg bg-accent/10 p-2.5 text-accent">
+                <span className="inline-flex rounded-lg bg-accent/10 p-2.5 text-accent-ink">
                   <Icon size={20} />
                 </span>
                 <h3 className="mt-4 font-semibold">{p.title}</h3>

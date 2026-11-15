@@ -21,7 +21,7 @@ export default function Experience() {
                   <CompanyLogo companyId={job.companyId} />
                   <div>
                     <h3 className="text-xl font-semibold">{job.role}</h3>
-                    <p className="font-mono text-sm text-accent">{job.company}</p>
+                    <p className="font-mono text-sm text-accent-ink">{job.company}</p>
                   </div>
                 </div>
                 <span className="font-mono text-xs text-faint">{job.period}</span>

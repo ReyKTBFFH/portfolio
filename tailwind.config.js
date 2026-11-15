@@ -4,27 +4,29 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Refined slate base
-        base: "#0A0E14",
-        surface: "#121821",
-        "surface-2": "#161D28",
-        border: "#1F2937",
+        // Red Hat dark neutrals
+        base: "#151515",
+        surface: "#1F1F1F",
+        "surface-2": "#292929",
+        border: "#383838",
         // Text
-        ink: "#E6EDF3",
-        muted: "#9CA3AF",
-        faint: "#6B7280",
+        ink: "#F0F0F0",
+        muted: "#C7C7C7",
+        faint: "#8A8D90",
         // Accents
-        accent: "#326CE5", // Kubernetes blue
-        "accent-soft": "#4C82EA",
-        cyan: "#38BDF8",
+        accent: "#EE0000", // Red Hat red: fills, borders, buttons
+        "accent-soft": "#BE0000", // darker red for button hover
+        "accent-ink": "#F56E6E", // lighter red for text on dark (readable contrast)
+        cyan: "#73BCF7", // PatternFly light blue
         // Operational status
         healthy: "#34D399",
         warning: "#FBBF24",
-        info: "#38BDF8",
+        info: "#73BCF7",
       },
       fontFamily: {
-        sans: ["Inter", "system-ui", "sans-serif"],
-        mono: ["'JetBrains Mono'", "ui-monospace", "monospace"],
+        sans: ["'Red Hat Text'", "system-ui", "sans-serif"],
+        display: ["'Red Hat Display'", "system-ui", "sans-serif"],
+        mono: ["'Red Hat Mono'", "ui-monospace", "monospace"],
       },
       maxWidth: {
         content: "72rem",

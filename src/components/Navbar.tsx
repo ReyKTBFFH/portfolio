@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Briefcase, FolderGit2, LineChart, Mail, Menu, Server, Terminal, User, X } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
+import { SiRedhatopenshift } from "react-icons/si";
 import { nav, profile } from "../data/portfolio";
 
 const navIcons: Record<string, LucideIcon> = {
@@ -27,13 +28,17 @@ export default function Navbar() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-colors ${
-        scrolled ? "border-b border-border bg-base/80 backdrop-blur-md" : "border-b border-transparent"
+        scrolled ? "border-b border-border bg-[#0F0F0F]/95 backdrop-blur-md" : "border-b border-border/60 bg-[#0F0F0F]/80"
       }`}
     >
       <nav className="section-shell flex h-16 items-center justify-between">
-        <a href="#top" className="font-mono text-sm font-medium tracking-tight">
-          <span className="text-faint">context:</span>{" "}
-          <span className="text-accent">production</span>
+        <a href="#top" className="flex items-center gap-3" aria-label="Back to top">
+          <SiRedhatopenshift size={26} className="text-accent" />
+          <span className="hidden font-display text-[17px] font-semibold tracking-tight text-ink lg:inline">
+            OpenShift
+          </span>
+          <span className="hidden h-5 w-px bg-border lg:inline-block" />
+          <span className="font-display text-[17px] font-medium tracking-tight text-ink">{profile.name}</span>
         </a>
 
         <div className="hidden items-center gap-8 md:flex">

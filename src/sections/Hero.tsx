@@ -32,7 +32,7 @@ export default function Hero() {
           <span className="text-border">·</span>
           <span>
             <span className="text-faint">STATUS</span>{" "}
-            <span className="status-badge-healthy">{profile.availability}</span>
+            <span className="status-badge-healthy normal-case">{profile.availability}</span>
           </span>
         </motion.div>
 
@@ -51,7 +51,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
-              className="mt-3 font-mono text-base text-accent md:text-lg"
+              className="mt-3 font-mono text-[1rem] text-accent-ink md:text-lg"
               aria-label={profile.role}
             >
               Senior <RoleTypewriter terms={profile.roleTerms} className="inline" /> Engineer

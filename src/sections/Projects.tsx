@@ -53,7 +53,7 @@ export default function Projects() {
                         href={project.url}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center gap-1 text-accent hover:text-accent-soft"
+                        className="inline-flex items-center gap-1 text-accent-ink hover:text-accent-ink"
                       >
                         Open <ArrowUpRight size={13} />
                       </a>
@@ -86,7 +86,7 @@ export default function Projects() {
                   <span className={statusBadge(project.status)}>{project.status}</span>
                   <ArrowUpRight
                     size={20}
-                    className="text-muted transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-accent"
+                    className="text-muted transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-accent-ink"
                   />
                 </div>
               </div>

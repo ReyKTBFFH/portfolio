@@ -18,7 +18,7 @@ export default function Stats() {
               {stats.map((stat) => (
                 <tr key={stat.label}>
                   <td className="text-ink">{stat.label}</td>
-                  <td className="font-mono text-lg font-semibold text-accent">{stat.value}</td>
+                  <td className="font-mono text-lg font-semibold text-accent-ink">{stat.value}</td>
                   <td className="font-mono text-xs">{stat.source}</td>
                 </tr>
               ))}

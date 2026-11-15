@@ -216,7 +216,7 @@ export default function SkillTerminal() {
       : tone === "error"
         ? "text-red-400"
         : tone === "accent"
-          ? "text-accent"
+          ? "text-accent-ink"
           : "text-muted";
 
   return (
@@ -243,7 +243,7 @@ export default function SkillTerminal() {
             </div>
           ))}
           <div className="flex items-center">
-            <span className="mr-2 text-accent">$</span>
+            <span className="mr-2 text-accent-ink">$</span>
             <input
               ref={inputRef}
               value={input}

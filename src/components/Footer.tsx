@@ -8,7 +8,7 @@ export default function Footer() {
           © {new Date().getFullYear()} {profile.name}
         </p>
         <p className="font-mono text-xs">
-          <a href="#platform" className="text-muted transition-colors hover:text-accent">
+          <a href="#platform" className="text-muted transition-colors hover:text-accent-ink">
             Platform details
           </a>
           <span className="mx-2 text-border">·</span>
