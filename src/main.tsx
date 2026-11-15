@@ -15,7 +15,7 @@ import App from "./App";
 // Keep it up for a short minimum so the logo animation can play, then mount the
 // app (so the hero's entrance animation is visible) and fade the loader out.
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const minBootMs = reduceMotion ? 0 : 1400;
+const minBootMs = reduceMotion ? 0 : 3400;
 
 setTimeout(() => {
   ReactDOM.createRoot(document.getElementById("root")!).render(
