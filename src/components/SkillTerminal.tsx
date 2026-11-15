@@ -28,7 +28,7 @@ const LEVELS: Line[] = [
   { text: "  Expert    - deep, day-to-day expertise" },
 ];
 
-const QUICK = ["kubectl get pods", "kubectl get skills", "whoami", "cat kubernetes", "contact"];
+const QUICK = ["kubectl get pods", "kubectl get skills", "whoami", "cat openshift", "contact"];
 
 export default function SkillTerminal() {
   const [history, setHistory] = useState<Line[]>([

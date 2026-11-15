@@ -1,7 +1,7 @@
-import { Calendar } from "lucide-react";
 import type { CompanyId } from "../data/portfolio";
 
-const logos: Record<Exclude<CompanyId, "break">, { label: string; color: string }> = {
+const logos: Record<CompanyId, { label: string; color: string }> = {
+  airtel: { label: "Airtel", color: "#E40000" },
   infosys: { label: "Infosys", color: "#007CC3" },
   kyndryl: { label: "Kyndryl", color: "#FF462D" },
   paytm: { label: "Paytm", color: "#00BAF2" },
@@ -14,18 +14,6 @@ export default function CompanyLogo({
   companyId: CompanyId;
   size?: number;
 }) {
-  if (companyId === "break") {
-    return (
-      <span
-        className="inline-flex shrink-0 items-center justify-center rounded-lg border border-border bg-base/60 text-muted"
-        style={{ width: size, height: size }}
-        aria-hidden="true"
-      >
-        <Calendar size={size * 0.45} />
-      </span>
-    );
-  }
-
   const { label, color } = logos[companyId];
 
   return (

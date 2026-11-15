@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight, Download, Github, Linkedin, MapPin } from "lucide-react";
-import { profile } from "../data/portfolio";
+import { SiRedhat } from "react-icons/si";
+import { certifications, profile } from "../data/portfolio";
 import PlatformTopology from "../components/PlatformTopology";
 import RoleTypewriter from "../components/RoleTypewriter";
 
@@ -26,7 +27,7 @@ export default function Hero() {
           <span className="text-border">·</span>
           <span>
             <span className="text-faint">ROLE</span>{" "}
-            <span className="text-cyan">DevSecOps/K8s</span>
+            <span className="text-cyan">OpenShift/K8s</span>
           </span>
           <span className="text-border">·</span>
           <span>
@@ -53,8 +54,7 @@ export default function Hero() {
               className="mt-3 font-mono text-base text-accent md:text-lg"
               aria-label={profile.role}
             >
-              DevSecOps &{" "}
-              <RoleTypewriter terms={profile.roleTerms} className="inline" /> Engineer
+              Senior <RoleTypewriter terms={profile.roleTerms} className="inline" /> Engineer
             </motion.p>
 
             <motion.p
@@ -111,11 +111,26 @@ export default function Hero() {
               </div>
             </motion.div>
 
+            <motion.a
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: 0.6, delay: 0.3 }}
+              href={certifications.verifyUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-8 inline-flex items-center gap-2.5 rounded-lg border border-border bg-surface px-3.5 py-2 text-sm transition-colors hover:border-[#EE0000]/50"
+            >
+              <SiRedhat size={18} className="text-[#EE0000]" />
+              <span className="text-ink">Red Hat Certified Engineer in OpenShift</span>
+              <span className="font-mono text-xs text-faint">RHCE · verify</span>
+              <ArrowUpRight size={14} className="text-faint" />
+            </motion.a>
+
             <motion.p
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.35 }}
-              className="mt-8 flex items-center gap-1.5 font-mono text-xs text-faint"
+              className="mt-6 flex items-center gap-1.5 font-mono text-xs text-faint"
             >
               <MapPin size={13} /> {profile.location}
             </motion.p>

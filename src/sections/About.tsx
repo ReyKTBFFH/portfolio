@@ -1,6 +1,7 @@
-import { Cpu, Shield, Terminal } from "lucide-react";
+import { ArrowUpRight, Cpu, Shield, Terminal } from "lucide-react";
+import { SiRedhat } from "react-icons/si";
 import SectionHeading from "../components/SectionHeading";
-import { about, principles } from "../data/portfolio";
+import { about, certifications, principles } from "../data/portfolio";
 
 const principleIcons = { shield: Shield, terminal: Terminal, cpu: Cpu };
 
@@ -28,6 +29,30 @@ export default function About() {
                 <div className="mt-1 text-sm text-muted">{h.label}</div>
               </div>
             ))}
+            <a
+              href={certifications.verifyUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="card group col-span-2 p-5 transition-colors hover:border-[#EE0000]/40"
+            >
+              <div className="flex items-center gap-2 font-semibold">
+                <SiRedhat size={18} className="text-[#EE0000]" /> Red Hat certified
+              </div>
+              <ul className="mt-3 space-y-2">
+                {certifications.credentials.map((c) => (
+                  <li key={c.short} className="flex gap-3 text-sm">
+                    <span className="w-16 shrink-0 font-mono text-xs leading-5 text-[#EE0000]">{c.short}</span>
+                    <span className="text-muted">
+                      {c.name}
+                      {c.exam && <span className="font-mono text-xs text-faint"> · {c.exam}</span>}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-3 inline-flex items-center gap-1 font-mono text-xs text-faint group-hover:text-ink">
+                Verify ID {certifications.certId} <ArrowUpRight size={12} />
+              </p>
+            </a>
           </div>
         </div>
 

@@ -3,10 +3,10 @@
 
 export const profile = {
   name: "Shreyansh Mishra",
-  role: "DevSecOps & Kubernetes Engineer",
-  roleTerms: ["Kubernetes", "DevOps", "Cloud", "Platform"] as const,
+  role: "Senior OpenShift Engineer",
+  roleTerms: ["OpenShift", "Platform", "Kubernetes", "DevSecOps"] as const,
   tagline:
-    "I run Kubernetes fleets, harden CI/CD, and ship AI workloads on infrastructure that doesn't wake me at 3am.",
+    "I build, patch, and scale Red Hat OpenShift clusters, and run them with GitOps so they don't wake me at 3am.",
   location: "Gurugram, Haryana, India",
   node: "gurugram-in",
   context: "production",
@@ -21,9 +21,8 @@ export const profile = {
 
 export const about = {
   summary: [
-    "I'm a Senior Associate Consultant at Infosys specializing in DevSecOps and cloud automation. I design secure, scalable CI/CD pipelines with Azure DevOps and Terraform, enabling reliable cloud infrastructure provisioning while reducing manual effort and deployment risk.",
-    "Much of my work centers on Kubernetes and Red Hat OpenShift — orchestrating containerized workloads, managing deployments, and building resilient infrastructure — alongside Docker, IaC, and AWS, all with a strong focus on security-by-design. I collaborate with cross-functional teams on vulnerability scanning, automated patch management, and secure pipeline integrations.",
-    "Beyond core DevOps, I'm exploring the intersection of AI and infrastructure: agentic systems, LLM-powered tooling, and what it takes to make software genuinely AI-native.",
+    "I'm a Senior OpenShift Engineer at Airtel Africa and a Red Hat Certified Engineer in OpenShift (RHCE). I run production Red Hat OpenShift Container Platform clusters end to end: building new clusters, patching and upgrading them, adding infra and worker nodes, and handling day-2 BAU operations for business-critical telecom services.",
+    "Day to day that means GitOps with Argo CD, Red Hat Quay for images, Operators through OLM, and RBAC, SCCs, and Prometheus alerting to keep the platform secure and observable. Before Airtel I ran OpenShift and DevSecOps pipelines at Infosys and automated 8,000+ Linux servers with Ansible at Kyndryl. Lately I'm also exploring agentic, LLM-powered tooling for operations.",
   ],
   highlights: [
     { value: "~60%", label: "Fewer failed production deployments" },
@@ -54,7 +53,7 @@ export const principles = [
 
 // Headline career numbers for the cluster health panel.
 export const stats = [
-  { value: "4+", label: "Years in production infra", source: "Infosys · Kyndryl · Paytm" },
+  { value: "5+", label: "Years in production infra", source: "Airtel Africa · Infosys · Kyndryl · Paytm" },
   { value: "8000+", label: "Servers automated", source: "Kyndryl fleet automation" },
   { value: "2", label: "Clouds: AWS · Azure", source: "Multi-cloud production workloads" },
   { value: "20+", label: "Tools in daily use", source: "K8s · Terraform · Ansible · CI/CD" },
@@ -77,12 +76,15 @@ export type SkillCategory = {
 
 export const skillCategories: SkillCategory[] = [
   {
-    id: "containers",
-    title: "Containers & Orchestration",
+    id: "openshift",
+    title: "OpenShift & Kubernetes",
     icon: "container",
     skills: [
-      { name: "OpenShift", band: "Expert", context: "Cluster ops, RBAC, SCCs, Routes" },
+      { name: "OpenShift", band: "Expert", context: "OCP 4.x install, upgrades, infra nodes, BAU" },
       { name: "Kubernetes", band: "Expert", context: "Production fleets, Helm, GitOps" },
+      { name: "Argo CD", band: "Advanced", context: "OpenShift GitOps, ApplicationSets" },
+      { name: "Red Hat Quay", band: "Advanced", context: "Registry, Clair scanning, mirroring" },
+      { name: "Operators (OLM)", band: "Advanced", context: "ODF, Logging, Compliance Operator" },
       { name: "Docker", band: "Expert", context: "Multi-stage builds, registry ops" },
       { name: "Helm", band: "Advanced", context: "Chart authoring, release management" },
     ],
@@ -123,6 +125,7 @@ export const skillCategories: SkillCategory[] = [
     title: "Observability",
     icon: "activity",
     skills: [
+      { name: "Prometheus", band: "Advanced", context: "Alertmanager, OpenShift monitoring" },
       { name: "Azure Monitor", band: "Advanced", context: "KQL alerting, AMA agents" },
       { name: "Grafana", band: "Advanced", context: "Dashboards, SLO tracking" },
       { name: "Nagios", band: "Working", context: "Production monitoring at scale" },
@@ -139,7 +142,7 @@ export const skillCategories: SkillCategory[] = [
   },
 ];
 
-export type CompanyId = "infosys" | "kyndryl" | "paytm" | "break";
+export type CompanyId = "airtel" | "infosys" | "kyndryl" | "paytm";
 
 export type Experience = {
   company: string;
@@ -151,12 +154,25 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
+    company: "Airtel Africa",
+    companyId: "airtel",
+    role: "Senior OpenShift Engineer",
+    period: "Oct 2026 - Present",
+    points: [
+      "Own day-2 operations and BAU support for production Red Hat OpenShift Container Platform (OCP 4.x) clusters running business-critical telecom services.",
+      "Build new clusters (IPI/UPI on vSphere and bare metal) and run patching and upgrades with pre-checks on ClusterOperators, etcd, MachineConfigPools, and PDBs.",
+      "Scale clusters with worker and dedicated infra nodes via MachineSets, moving router, registry, monitoring, and logging onto infra nodes.",
+      "Run GitOps with Argo CD (OpenShift GitOps) and administer Red Hat Quay (robot accounts, Clair scanning, mirroring, oc-mirror for disconnected installs).",
+      "Manage Operators through OLM and enforce RBAC, SCCs, NetworkPolicies, certificate rotation, and etcd backups; drive incident and change management.",
+    ],
+  },
+  {
     company: "Infosys",
     companyId: "infosys",
     role: "Senior Associate Consultant",
-    period: "Mar 2025 - Present",
+    period: "Mar 2025 - Oct 2026",
     points: [
-      "Administer and scale Red Hat OpenShift clusters supporting enterprise containerized workloads, managing projects, deployments, RBAC, and pod/node lifecycle to deliver resilient production environments.",
+      "Administered and scaled Red Hat OpenShift clusters supporting enterprise containerized workloads, managing projects, deployments, RBAC, and pod/node lifecycle to deliver resilient production environments.",
       "Managed application deployments and rolling updates on OpenShift using Deployments, Routes, and Helm charts, reducing failed production releases by ~60% and shortening lead time for changes by ~70% through automated rollout and rollback strategies.",
       "Enforced DevSecOps practices on OpenShift and Azure, including image vulnerability scanning, Security Context Constraints (SCCs), and automated patch management, decreasing security regressions and high-severity findings by ~70% before release.",
       "Managed IaC and configuration orchestration with Terraform and Ansible across OpenShift, Azure, and hybrid cloud environments, achieving >95% environment parity between staging and production and enabling reproducible, auditable deployments.",
@@ -178,20 +194,10 @@ export const experience: Experience[] = [
     ],
   },
   {
-    company: "Career Break",
-    companyId: "break",
-    role: "Upskilling & Learning",
-    period: "May 2023 - Oct 2023",
-    points: [
-      "Took an intentional break to go deep on cloud-native and DevSecOps: Kubernetes, Terraform, CI/CD, and Linux hardening.",
-      "Built hands-on labs and pipelines that led directly into automation-focused roles.",
-    ],
-  },
-  {
     company: "Paytm",
     companyId: "paytm",
     role: "Software Engineer",
-    period: "Jan 2021 - May 2023",
+    period: "Jan 2021 - Oct 2023",
     points: [
       "Gained foundational container experience deploying and managing applications with Docker and Kubernetes.",
       "Managed Linux environments (CentOS, Ubuntu, RHEL) and VMware vSphere infrastructure, including HA and vSAN.",
@@ -199,6 +205,16 @@ export const experience: Experience[] = [
     ],
   },
 ];
+
+export const certifications = {
+  verifyUrl: "https://rhtapps.redhat.com/verify?certId=260-123-740",
+  certId: "260-123-740",
+  credentials: [
+    { name: "Red Hat Certified Engineer in OpenShift", short: "RHCE", exam: null, earned: "Oct 2026" },
+    { name: "Red Hat Certified Advanced System Administrator in OpenShift", short: "RHCASA", exam: "EX380", earned: "Oct 2026" },
+    { name: "Red Hat Certified System Administrator in OpenShift", short: "RHCSA", exam: "EX280", earned: "Sep 2026" },
+  ],
+};
 
 export type DeploymentStatus = "Running" | "ContainerCreating";
 

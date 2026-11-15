@@ -16,7 +16,7 @@ export default function Skills() {
           section="WORKLOADS"
           label="toolchain.list"
           title="Toolchain in production"
-          intro="A DevSecOps toolchain centered on Kubernetes, infrastructure-as-code, and applied AI."
+          intro="A platform toolchain centered on Red Hat OpenShift, GitOps, infrastructure-as-code, and DevSecOps."
         />
 
         <div className="status-panel overflow-x-auto">
@@ -55,7 +55,7 @@ export default function Skills() {
             <h3 className="text-2xl font-semibold tracking-tight">Skills console</h3>
             <p className="mt-2 text-muted">
               Try <code className="font-mono text-cyan">kubectl get pods</code> or{" "}
-              <code className="font-mono text-cyan">cat kubernetes</code> to explore.
+              <code className="font-mono text-cyan">cat openshift</code> to explore.
             </p>
           </div>
           <SkillTerminal />

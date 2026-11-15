@@ -6,12 +6,17 @@ import {
   SiTerraform,
   SiLinux,
   SiGrafana,
+  SiRedhat,
+  SiRedhatopenshift,
+  SiArgo,
+  SiPrometheus,
 } from "react-icons/si";
 import { FaAws } from "react-icons/fa6";
 import { VscAzure, VscAzureDevops } from "react-icons/vsc";
 import {
   Activity,
   Bot,
+  Boxes,
   Bug,
   Cloud,
   Cpu,
@@ -28,7 +33,12 @@ type IconCmp = React.ComponentType<{ size?: number | string; className?: string 
 // Maps a technology/tag name (lowercased) to a self-contained inline-SVG logo.
 // Real brand marks where they exist; a fitting Lucide glyph for concepts.
 const MAP: Record<string, IconCmp> = {
+  openshift: SiRedhatopenshift,
   kubernetes: SiKubernetes,
+  "argo cd": SiArgo,
+  "red hat quay": SiRedhat,
+  "operators (olm)": Boxes,
+  prometheus: SiPrometheus,
   docker: SiDocker,
   helm: SiHelm,
   ansible: SiAnsible,
