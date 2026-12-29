@@ -121,8 +121,8 @@ export default function Hero() {
               className="mt-8 inline-flex items-center gap-2.5 rounded-lg border border-border bg-surface px-3.5 py-2 text-sm transition-colors hover:border-[#EE0000]/50"
             >
               <SiRedhat size={18} className="text-[#EE0000]" />
-              <span className="text-ink">Red Hat Certified Engineer in OpenShift</span>
-              <span className="font-mono text-xs text-faint">RHCE · verify</span>
+              <span className="text-ink">Red Hat Certified Architect in OpenShift</span>
+              <span className="font-mono text-xs text-faint">RHCA · verify</span>
               <ArrowUpRight size={14} className="text-faint" />
             </motion.a>
 

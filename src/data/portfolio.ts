@@ -21,7 +21,7 @@ export const profile = {
 
 export const about = {
   summary: [
-    "I'm a Senior OpenShift Engineer at Airtel Africa and a Red Hat Certified Engineer in OpenShift (RHCE). I run production Red Hat OpenShift Container Platform clusters end to end on 200+ Dell and Lenovo bare-metal servers: building new clusters, patching and upgrading them, rolling out server firmware upgrades, adding infra and worker nodes, and handling day-2 BAU operations for business-critical telecom services.",
+    "I'm a Senior OpenShift Engineer at Airtel Africa and a Red Hat Certified Architect in OpenShift (RHCA), holding specialist certifications in OpenShift Advanced Cluster Security, Advanced Cluster Management, and OpenShift Virtualization. I run production Red Hat OpenShift Container Platform clusters end to end on 200+ Dell and Lenovo bare-metal servers: building new clusters, patching and upgrading them, rolling out server firmware upgrades, adding infra and worker nodes, and handling day-2 BAU operations for business-critical telecom services.",
     "Day to day that means GitOps with Argo CD, Red Hat Quay for images, Operators through OLM, and RBAC, SCCs, and Prometheus alerting to keep the platform secure and observable. Before Airtel I ran OpenShift and DevSecOps pipelines at Infosys and automated 8,000+ Linux servers with Ansible at Kyndryl. Lately I'm also exploring agentic, LLM-powered tooling for operations.",
   ],
   highlights: [
@@ -213,6 +213,10 @@ export const certifications = {
   verifyUrl: "https://rhtapps.redhat.com/verify?certId=260-123-740",
   certId: "260-123-740",
   credentials: [
+    { name: "Red Hat Certified Architect in OpenShift", short: "RHCA", exam: null, earned: "Dec 2026" },
+    { name: "Red Hat Certified Specialist in OpenShift Advanced Cluster Security", short: "ACS", exam: "EX430", earned: "Dec 2026" },
+    { name: "Red Hat Certified Specialist in OpenShift Advanced Cluster Management", short: "ACM", exam: "EX432", earned: "Dec 2026" },
+    { name: "Red Hat Certified Specialist in OpenShift Virtualization", short: "OCP-Virt", exam: "EX316", earned: "Dec 2026" },
     { name: "Red Hat Certified Engineer in OpenShift", short: "RHCE", exam: null, earned: "Oct 2026" },
     { name: "Red Hat Certified Advanced System Administrator in OpenShift", short: "RHCASA", exam: "EX380", earned: "Oct 2026" },
     { name: "Red Hat Certified System Administrator in OpenShift", short: "RHCSA", exam: "EX280", earned: "Sep 2026" },
